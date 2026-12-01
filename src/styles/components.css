@@ -1,0 +1,44 @@
+.placeholder-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0}
+.placeholder-image{position:relative;width:100%;overflow:hidden;border-radius:var(--radius-lg);aspect-ratio:16/10;display:flex;align-items:center;justify-content:center}
+.placeholder-image.ratio-portrait{aspect-ratio:3/4}.placeholder-image.ratio-wide{aspect-ratio:21/9}
+.ph-hero{background:linear-gradient(145deg,#071226 0%,#123B83 45%,#0A1B3A 100%)}
+.ph-residential{background:linear-gradient(150deg,#0A1B3A,#2563EB 50%,#071226)}
+.ph-commercial{background:linear-gradient(145deg,#071226,#123B83,#0A1B3A)}
+.ph-industrial{background:linear-gradient(160deg,#0A1B3A,#1e3a5f,#071226)}
+.ph-repairs{background:linear-gradient(150deg,#123B83,#2563EB,#0A1B3A)}
+.ph-panel{background:linear-gradient(145deg,#071226,#3B82F6 40%,#0A1B3A)}
+.ph-wiring{background:linear-gradient(155deg,#0A1B3A,#123B83,#071226)}
+.ph-lighting{background:linear-gradient(140deg,#123B83,#7C3AED 40%,#071226)}
+.ph-outlets{background:linear-gradient(150deg,#0A1B3A,#2563EB,#123B83)}
+.ph-safety{background:linear-gradient(145deg,#071226,#123B83,#0A1B3A)}
+.ph-testing{background:linear-gradient(160deg,#0A1B3A,#2563EB,#071226)}
+.ph-surge{background:linear-gradient(145deg,#123B83,#7C3AED,#0A1B3A)}
+.ph-generator{background:linear-gradient(150deg,#071226,#1e3a5f,#0A1B3A)}
+.ph-ev{background:linear-gradient(145deg,#0A1B3A,#2563EB 45%,#071226)}
+.ph-solar{background:linear-gradient(150deg,#123B83,#3B82F6,#0A1B3A)}
+.ph-battery{background:linear-gradient(145deg,#071226,#2563EB,#123B83)}
+.ph-smart{background:linear-gradient(160deg,#0A1B3A,#7C3AED 40%,#071226)}
+.ph-data{background:linear-gradient(145deg,#123B83,#0A1B3A,#071226)}
+.ph-outdoor{background:linear-gradient(150deg,#0A1B3A,#123B83,#2563EB)}
+.ph-emergency{background:linear-gradient(145deg,#071226,#1e1b4b,#0A1B3A)}
+.accordion{border:1px solid var(--color-border);border-radius:var(--radius-lg);overflow:hidden;background:var(--surface)}
+.accordion-item+.accordion-item{border-top:1px solid var(--color-border)}
+.accordion-trigger{width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 1.25rem;background:transparent;border:none;font-family:inherit;font-size:var(--text-base);font-weight:600;text-align:left;color:var(--color-text);cursor:pointer}
+.accordion-trigger:hover{background:rgba(37,99,235,.04)}
+.accordion-trigger svg{flex-shrink:0;transition:transform var(--duration) var(--ease);color:var(--color-electric)}
+.accordion-trigger[aria-expanded=true] svg{transform:rotate(180deg)}
+.accordion-panel{padding:0 1.25rem 1.15rem;font-size:var(--text-sm);color:#5a6f8a;line-height:1.65}
+.accordion-panel[hidden]{display:none}
+.form-group{margin-bottom:1.25rem}
+.form-group label{display:block;font-size:var(--text-sm);font-weight:600;margin-bottom:.4rem;color:var(--color-text)}
+.form-group .hint{font-size:var(--text-xs);color:#5a6f8a;margin-top:.3rem}
+.form-group .error{font-size:var(--text-xs);color:#B42318;margin-top:.3rem}
+.form-input,.form-select,.form-textarea{width:100%;padding:.7rem .9rem;font-family:inherit;font-size:var(--text-base);color:var(--color-text);background:var(--surface);border:1.5px solid var(--color-border);border-radius:var(--radius-md);transition:border-color var(--duration) var(--ease),box-shadow var(--duration) var(--ease)}
+.form-input:focus,.form-select:focus,.form-textarea:focus{outline:none;border-color:var(--color-electric);box-shadow:0 0 0 3px rgba(37,99,235,.18)}
+.form-input.is-invalid,.form-select.is-invalid,.form-textarea.is-invalid{border-color:#B42318}
+.form-textarea{min-height:8rem;resize:vertical}
+.form-checkbox{display:flex;align-items:flex-start;gap:.65rem;font-size:var(--text-sm);color:#5a6f8a}
+.form-checkbox input{margin-top:.2rem;accent-color:var(--color-electric);width:1.1rem;height:1.1rem;flex-shrink:0}
+.form-actions{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.form-note{font-size:var(--text-sm);color:#5a6f8a;padding:1rem;background:var(--color-ice);border-radius:var(--radius-md);border:1px solid var(--color-border)}
+.form-success{padding:1.25rem;background:rgba(37,99,235,.08);border:1px solid rgba(37,99,235,.25);border-radius:var(--radius-md);color:var(--color-deep-blue);font-size:var(--text-sm)}

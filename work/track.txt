@@ -1,0 +1,50 @@
+﻿PROVIDUS ELECTRICAL â€” TRACKING LOG
+Last updated: 11 November 2026
+
+COMPLETED
+[âœ“] Inspected starter; preserved lockfile
+[âœ“] No npm install; no node_modules modified
+[âœ“] Brand: Providus Electrical (exact spelling)
+[âœ“] Blue/purple glass design system
+[âœ“] siteConfig with confirmed phone + WhatsApp; email/address gated
+[âœ“] 20 published service pages with distinct content
+[âœ“] Header mega-menu, mobile menu, five-item dock (Call|WhatsApp|Home|Services|Estimate)
+[âœ“] Home, About, Services, Process, Projects (empty state), Resources, FAQs, Contact, Estimate
+[âœ“] Privacy, Terms, 404
+[âœ“] Estimate form: mailto when email configured; honest handoff messaging
+[âœ“] SEO meta, breadcrumbs, skip link, reduced motion
+
+OWNER INPUTS
+[ ] Business email (enables form)
+[ ] Business address (if to publish)
+[ ] Service areas
+[ ] Project photos and case studies
+[ ] Credentials only if verified and approved
+[ ] Review Privacy & Terms
+[ ] Production domain
+
+END
+
+
+UPDATED OWNER REQUIREMENTS â€” 25 November 2026
+[âœ“] Correct brand spelling: Providus Electrical throughout source and metadata
+[âœ“] Business phone: +1 825-394-2382
+[âœ“] Primary WhatsApp: +2348071038973 (first in UI)
+[âœ“] Secondary WhatsApp: +2348071038973
+[âœ“] TikTok, Facebook and YouTube profiles set to @V64digital
+[âœ“] Instagram, LinkedIn, X and Pinterest link to TikTok @V64digital
+[âœ“] Inline SVG social icons added
+[âœ“] Company image configured in hero and company imagery
+[âœ“] V64 Digital image added to developer credit
+[âœ“] Owner-provided Google Drive image IDs converted to lh3.googleusercontent.com
+[âœ“] Supplied external service imagery mapped to relevant service placeholders
+[ ] Verify every remote image loads on production hosting
+[ ] Verify all social profile URLs/handles before public launch
+[ ] Run production build and lint checks
+[ ] Final responsive and broken-image QA
+
+IMAGE / SOCIAL NOTES
+- The company image is the supplied Providus Electrical image.
+- The V64 Digital image is used only for the developer credit.
+- Primary WhatsApp is always listed before the secondary WhatsApp.
+- Image URLs are remote; keep meaningful alt text and graceful fallback styling.

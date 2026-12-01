@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Providus Electrical">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102b4e"/>
+      <stop offset="1" stop-color="#061426"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <path d="M44 13H19v38h25v-8H28v-7h14v-8H28v-7h16z" fill="url(#accent)"/>
+  <path d="m47 8-9 16h8l-7 14 18-21h-9l6-9z" fill="#f8fafc" stroke="#102b4e" stroke-width="1" stroke-linejoin="round"/>
+</svg>

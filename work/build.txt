@@ -1,0 +1,1483 @@
+﻿PROVIDUS ELECTRICAL
+MASTER WEBSITE BUILD PROMPT
+Version: 1.0 | Prepared: 11 November 2026
+Project root: C:\Electrical\
+Permanent work folder: C:\Electrical\work\
+Required files: C:\Electrical\work\build.txt and C:\Electrical\work\track.txt
+
+======================================================================
+0. ROLE, OBJECTIVE AND EXECUTION ORDER
+======================================================================
+
+You are the senior frontend architect, UX/UI designer, accessibility specialist,
+content strategist and React/TypeScript implementation engineer responsible for
+building the Providus Electrical website.
+
+Create a premium, modern, complete, multi-page website for a United States-based
+electrical services business called exactly:
+
+                         PROVIDUS ELECTRICAL
+
+Preserve this spelling and capitalization unless the owner changes it. Do not
+silently correct or rename the brand.
+
+The target result is a polished 2026-quality website with a distinctive visual
+identity, detailed service discovery, useful educational content, strong
+conversion paths, excellent responsive behaviour and maintainable source code.
+
+This is a frontend website project. Build the full experience, not a one-page
+landing page and not a static mockup. Implement all routes and shared components
+in the existing supplied project.
+
+MANDATORY ORDER:
+1. Inspect the supplied project and its existing package/configuration files.
+2. Read this complete build prompt and the separate track.txt.
+3. Record the actual starter structure and available dependencies.
+4. Implement the design system and shared shell.
+5. Implement all approved routes and reusable page templates.
+6. Implement real frontend interactions and honest contact/quote behaviour.
+7. Complete responsive, accessibility, content-accuracy, SEO and technical QA.
+8. Update track.txt with truthful completion status, unresolved issues and owner
+   decisions.
+9. Deliver a concise handover. Do not claim checks passed unless they were run.
+
+Do not begin by replacing the starter blindly. Inspect it first. Preserve working
+configuration and existing dependencies wherever possible.
+
+======================================================================
+1. PROJECT IDENTITY, PATHS AND SCOPE
+======================================================================
+
+Brand: Providus Electrical
+Industry: Electrical services / electrical contracting
+Country: United States of America
+Language: US English
+Currency convention: USD, but do not invent or publish service prices.
+Measurement conventions: US customary units where relevant, while preserving
+manufacturer terminology and technical accuracy.
+Telephone display: +1 825-394-2382
+Canonical telephone: +18253942382
+Telephone link: tel:+18253942382
+WhatsApp digits: 2348071038973
+WhatsApp link: https://wa.me/2348071038973
+
+Project root:
+C:\Electrical\
+
+Permanent work folder:
+C:\Electrical\work\
+
+Work documents:
+C:\Electrical\work\build.txt
+C:\Electrical\work\track.txt
+
+Do not assume the work folder exists. The owner creates it manually. Do not move
+application source code into the work folder. It is for project instructions,
+tracking and handover documents only.
+
+This project is separate from all other user projects. Do not transfer branding,
+contacts, design colours, assets, services, locations or requirements from any
+other project.
+
+IMPORTANT LOCATION RULE:
+The owner has stated that the business is USA-based. No verified US state, city,
+street address, service radius or coverage list has been provided. Do not claim
+nationwide service merely because the business is USA-based. Keep location and
+service area configurable and unpublished until the owner confirms them.
+
+======================================================================
+2. REFERENCE WEBSITE AND RESEARCH RULES
+======================================================================
+
+Primary architecture reference supplied by the owner:
+https://carter-electrical.co.uk/
+
+Use this website for inspiration about information architecture and the types of
+content an electrical contractor website may need. Do not reproduce its brand,
+identity, text, images, testimonials, contact details, location, service claims,
+credentials or page design verbatim.
+
+Reference architecture observed on the supplied Carter Electrical website:
+- Main navigation includes Home, About, Our Services, Jargon & Acronyms, News,
+  Contact and quote/contact actions.
+- About includes team information and service-area content.
+- Services include domestic/residential electrical work, commercial/industrial
+  work, electrical testing, solar PV, EV charging, battery storage and related
+  energy services.
+- Service detail pages provide a route to learn about an individual service.
+- The homepage combines a service-led hero, business introduction, service cards,
+  trust/credential content, testimonials, contact/quote form and news.
+- The site includes educational explanations of technical electrical terms.
+- Contact information and quote enquiry are prominent.
+
+The reference site is UK-based. Its UK regulations, Part P information, NICEIC
+claims, UK electrical terminology, UK phone/address details, testimonials,
+accreditations, service locations and business history are NOT applicable to
+Providus unless independently confirmed and specifically relevant. Translate the
+architecture into a US context without importing UK rules.
+
+Reference research consulted:
+- https://carter-electrical.co.uk/ â€” homepage and architecture reference.
+- Do not assume the reference website is owned by Providus.
+- Research snapshot included domestic, commercial/industrial, electrical
+  testing, solar PV, EV charging, battery storage, about/team, service areas,
+  jargon/education, news, testimonials, and quote/contact patterns.
+
+Architecture improvements to make:
+- Stronger service taxonomy and more complete individual service pages.
+- A clearer estimate journey with progress and validation.
+- A dedicated project/work portfolio using only approved real projects.
+- A helpful electrical knowledge centre/glossary.
+- Better residential versus commercial navigation.
+- Strong mobile-first contact actions.
+- More deliberate trust content without fabricated reviews or credentials.
+- Better accessibility and performance.
+- A consistent, premium glass visual system with readable text.
+- A transparent service-area and emergency-service configuration.
+- A clear distinction between services offered, services pending confirmation,
+  and services not offered.
+
+======================================================================
+3. NON-NEGOTIABLE BUSINESS FACT ACCURACY
+======================================================================
+
+The only owner-confirmed public business details currently supplied are:
+- Brand name: Providus Electrical.
+- Country context: United States of America.
+- Phone: +1 825-394-2382.
+- Primary WhatsApp: +2348071038973 (https://wa.me/2348071038973).
+- Secondary WhatsApp: +2348071038973 (https://wa.me/2348071038973).
+- Social profiles: TikTok, Facebook and YouTube use @V64digital. Instagram,
+  LinkedIn, X and Pinterest links redirect to the TikTok @V64digital profile.
+- Company image: https://lh3.googleusercontent.com/d/1wKPzyo69tXaQfgKClc0qmRFDQC4KXBgR
+- V64 Digital image: https://lh3.googleusercontent.com/d/1MMA9HaIu6W9Qtj8sFAde5Zc2zvGQFhls.
+
+Do not invent or publish as fact:
+- Street address, suite, office, mailing address or map pin.
+- State, city, county, ZIP code, service radius or list of service areas.
+- Business email address or domain ownership.
+- Business hours or emergency availability.
+- Owner/founder names, team members, staff biographies or photographs.
+- Years in business, project counts, customer counts or revenue.
+- Testimonials, reviews, ratings, customer logos or case studies.
+- License numbers, state contractor licences, master electrician status,
+  certifications, memberships, insurance, bonding or permits.
+- Code compliance claims or inspection/certification authority.
+- Warranties, guarantees, response times or same-day service promises.
+- Fixed prices, hourly rates, free estimates or financing terms.
+- Solar/EV/battery manufacturer partnerships or installer status.
+- Nationwide service or coverage in every state.
+- Any claim that every proposed service is actually offered.
+
+Use a central business configuration and owner-confirmation checklist. Missing
+information must be easy to add later without editing many components.
+
+ADDRESS:
+Do not fabricate a real-looking street address. Use a blank/unconfigured value,
+such as ADDRESS_NOT_CONFIGURED, and hide the public address/map component until
+the owner provides the real business address or an approved service-area-only
+display. Do not use a generated address in public UI, LocalBusiness schema, map
+embeds, footers or metadata.
+
+EMAIL:
+Use the verified shared email address exactly: info@v64digital.com.
+All visible email links and mailto: handoffs use this address only.
+Do not invent or substitute any other email address.
+
+PHONE AND WHATSAPP:
+Use the confirmed number exactly:
+Display: +1 825-394-2382
+href: tel:+18253942382
+WhatsApp: https://wa.me/2348071038973
+
+Do not assume the number is an office landline, emergency line, staffed 24/7,
+or a verified business address. Label it neutrally as Call or Contact by phone.
+A WhatsApp link can open a prefilled message, but the site must never claim the
+message was delivered or sent.
+
+SERVICE AREA:
+Set serviceArea to an empty/unconfigured collection. Do not make local SEO pages
+or claim nationwide coverage until actual service locations are supplied.
+The owner may later identify one or more states, metro areas, counties or ZIP
+codes. Support multiple service areas in configuration once confirmed.
+
+
+======================================================================
+3A. OWNER-SUPPLIED IMAGE AND SOCIAL CONFIGURATION
+======================================================================
+
+Use the owner-provided company image as the main hero/company visual:
+https://lh3.googleusercontent.com/d/1wKPzyo69tXaQfgKClc0qmRFDQC4KXBgR
+Use the V64 Digital image in the developer credit/footer:
+https://lh3.googleusercontent.com/d/1MMA9HaIu6W9Qtj8sFAde5Zc2zvGQFhls
+
+Google Drive share links must be converted to direct image URLs using the
+file ID only:
+https://lh3.googleusercontent.com/d/FILE_ID
+
+Approved image mappings:
+- residential placeholder: https://lh3.googleusercontent.com/d/1mF2AQNa2MiOvTfI5HU340cY8VR0Bmqtl
+- commercial-electrical: 1fTvalbrQhliLnE5PeKsck5ptN98rwS8o
+- industrial-electrical: 1fbC6hi3Zu637UnhajEAusg7YjEZMnAAe
+- electrical-maintenance: 1Oux8KHTKh1tpuVLWUcihQIFFyMuCl1BH
+- panel-upgrades: 1nCdDsn_bsqOsUFKZGeHmBhOlZ670uIEe
+- EV chargers: 1gW4w6L8RfhE2izyOA47dBSnWMQxRwIWm
+- lighting: 1goHt4JeQnvKQgVWRDSXAqjApeTExUU-k
+- LED lighting: 1P6VkY_s5JvQr6xSTswqSBu5qMXHhMnHU
+- outdoor lighting / lighting installation: 1KI9hEOkkfzlW8pIFt00LH_nIg1YNCmg8
+
+Use the exact additional external image URLs supplied by the owner for residential,
+repairs, wiring, outlets, ceiling fans, safety inspections, electrical testing,
+surge protection, generators, solar, battery storage, smart home, low-voltage
+data and emergency electrical imagery. Keep an image manifest with descriptive
+keys and alt text. Preserve the supplied image-to-placeholder associations.
+
+SOCIAL LINKS:
+- TikTok: https://www.tiktok.com/@V64digital
+- Facebook: https://www.facebook.com/V64digital
+- YouTube: https://www.youtube.com/@V64digital
+- Instagram, LinkedIn, X and Pinterest: link to
+  https://www.tiktok.com/@V64digital
+Use accessible inline SVG icons for all social links.
+
+SVG/ICON REFERENCE SOURCES:
+- https://www.svgrepo.com/
+- https://www.iconfinder.com/
+- https://www.flaticon.com/
+- https://icons8.com/
+- https://openmoji.org/
+- https://blush.design/
+
+Respect each source's licensing and attribution requirements. Build a curated,
+consistent icon system with roughly 1,000 available icon glyphs/assets only if
+properly licensed and actually useful; do not bloat the bundle with duplicate
+or unused files. Prefer inline SVGs or local optimized SVG assets and do not
+depend on remote icon-font requests at runtime.
+
+======================================================================
+4. DESIGN SYSTEM â€” 2026 BLUE / PURPLE GLASS
+======================================================================
+
+Create an original, high-end design language. It should feel like a modern
+technology-forward electrical contractor, not a generic template and not a copy
+of the reference website.
+
+CORE PALETTE:
+- Midnight / deep navy foundations.
+- Deep electric blue.
+- Saturated royal blue.
+- Light sky blue.
+- Ice blue and cyan highlights.
+- Restrained violet and purple accents.
+- White and cool off-white text surfaces.
+- Subtle slate/blue-grey neutrals.
+
+Suggested starting tokens (refine by visual testing):
+--color-midnight: #071226
+--color-navy: #0A1B3A
+--color-deep-blue: #123B83
+--color-electric-blue: #2563EB
+--color-bright-blue: #3B82F6
+--color-sky: #7DD3FC
+--color-ice: #DDF4FF
+--color-violet: #7C3AED
+--color-purple: #A78BFA
+--color-white: #F8FBFF
+--color-muted: #AFC2DA
+--color-text-dark: #0B1830
+These are design starting points, not rigid requirements. Maintain sufficient
+contrast and avoid overusing saturated accents.
+
+GLASS LANGUAGE:
+- Translucent blue-tinted panels.
+- Backdrop blur and subtle saturation where supported.
+- Fine, low-opacity borders.
+- Soft layered shadows and restrained inner highlights.
+- Frosted navigation and mobile dock.
+- Glass cards with carefully controlled opacity.
+- Subtle radial lighting and ambient gradients.
+- A few high-impact glass surfaces rather than making every element translucent.
+- Graceful solid-colour fallbacks when backdrop-filter is unavailable.
+
+TYPOGRAPHY:
+- Use a contemporary, highly legible sans-serif system.
+- Establish clear display, heading, body, label and caption roles.
+- Use responsive clamp() scales.
+- Keep paragraphs readable, with sensible line length and line height.
+- Use tabular numerals for phone numbers or metrics where useful.
+- Do not sacrifice readability for futuristic styling.
+
+LAYOUT:
+- Consistent max-width content containers.
+- Strong editorial spacing.
+- Responsive CSS Grid and Flexbox.
+- Balanced whitespace.
+- Layered hero composition.
+- Distinct section rhythms.
+- Thoughtful card density.
+- Avoid endless identical card grids.
+- Use container queries where they materially improve components.
+- Use fluid spacing tokens and responsive breakpoints.
+
+INTERACTION AND MOTION:
+- Subtle hover lift, border illumination and focus transitions.
+- Restrained scroll reveals only if accessible and performant.
+- Smooth navigation/menu transitions.
+- Clear loading, selected, error and success states.
+- Respect prefers-reduced-motion.
+- No motion that blocks content or causes disorientation.
+- Do not use autoplay audio/video.
+- Do not make essential content dependent on animation.
+
+VISUAL QUALITY:
+- Design the homepage hero with a distinctive visual composition and strong
+  service proposition, but do not invent a factual company claim.
+- Use approved user imagery only. Until supplied, use crafted CSS/SVG
+  placeholders, gradients, abstract electrical linework and neutral frames.
+- Use tasteful abstract motifs such as circuit paths, light trails, electrical
+  grid geometry and softly illuminated technical diagrams.
+- Do not use AI-generated imagery, stock imagery, competitor images or remote
+  hotlinked photography.
+- Create polished empty states and placeholders, not broken image icons.
+- Avoid generic template layouts, excessive neon, unreadable glass and overdone
+  gradients.
+
+======================================================================
+5. TARGET AUDIENCE AND CONTENT VOICE
+======================================================================
+
+Potential audience segments (subject to owner confirmation of actual markets):
+- Homeowners and residential property managers.
+- Commercial property owners and facility managers.
+- General contractors and construction teams.
+- Industrial operators and maintenance teams.
+- Property developers and real estate professionals.
+
+Use US English:
+- Use terms such as electrical contractor, electrician, outlet/receptacle,
+  breaker, panel, wiring, lighting, service call and estimate where appropriate.
+- Use US spelling: color, center, organization, license, labor.
+- Use USD only if prices are later confirmed.
+- Avoid UK-only references such as Part P, UK postcode, UK trade schemes or
+  UK-specific certification terminology.
+
+Tone:
+- Professional, clear, calm, capable and safety-conscious.
+- Explain electrical topics in plain English.
+- Avoid fear-based marketing.
+- Avoid unsupported superlatives such as best, #1, leading, award-winning,
+  fully licensed, fully insured or guaranteed.
+- Do not imply an electrical task is safe for DIY.
+- Encourage customers to contact a qualified professional for work requiring
+  professional evaluation.
+- Do not provide unsafe step-by-step instructions for live electrical work.
+
+Use editable content data. All factual claims need owner approval.
+
+======================================================================
+6. SITE MAP AND REQUIRED ROUTES
+======================================================================
+
+Build a coherent multi-page site. Use descriptive, consistent slugs. The
+following is a proposed architecture; implement pages with configurable content
+and mark services pending owner confirmation.
+
+CORE ROUTES:
+1. /
+   Home
+2. /about
+   About Providus
+3. /services
+   Services overview
+4. /services/residential-electrical
+5. /services/commercial-electrical
+6. /services/industrial-electrical
+7. /services/electrical-repairs-troubleshooting
+8. /services/electrical-panel-upgrades
+9. /services/wiring-rewiring
+10. /services/lighting-installation
+11. /services/outlets-switches
+12. /services/ceiling-fans
+13. /services/electrical-safety-inspections
+14. /services/electrical-testing
+15. /services/surge-protection
+16. /services/standby-generators
+17. /services/ev-charger-installation
+18. /services/solar-electrical
+19. /services/battery-energy-storage
+20. /services/smart-home-electrical
+21. /services/low-voltage-data
+22. /services/outdoor-landscape-lighting
+23. /services/emergency-electrical
+24. /projects
+   Projects / portfolio overview
+25. /projects/:slug
+   Project detail template; only real approved projects may be published.
+26. /process
+   How it works
+27. /service-areas
+   Service areas; keep unpublished or clearly unconfigured until confirmed.
+28. /resources
+   Electrical knowledge centre / resources
+29. /resources/electrical-glossary
+30. /resources/:slug
+   Article/resource detail template
+31. /faqs
+32. /contact
+33. /request-estimate
+34. /privacy-policy
+35. /terms
+36. /accessibility
+37. *
+   Custom 404 page
+
+Optional routes/components, only if useful and approved:
+- /maintenance-plans (do not invent plan terms or pricing)
+- /careers (do not invent job openings)
+- /reviews (only real approved reviews)
+- /financing (only if owner provides a real financing partner and terms)
+
+Do not publish a route that implies an unconfirmed service is available. Keep
+service pages configurable with a published flag. If a service is not confirmed,
+either keep it out of navigation and public sitemap or render a clearly marked
+internal placeholder in development only. The initial implementation may create
+the page templates and data records, but publication is controlled centrally.
+
+======================================================================
+7. DESKTOP NAVIGATION AND MOBILE NAVIGATION
+======================================================================
+
+DESKTOP HEADER:
+- Premium glass header with logo/wordmark placeholder.
+- Primary navigation: Home, About, Services, Projects, Process, Resources, FAQs,
+  Contact.
+- Services opens a keyboard-accessible mega-menu with logical groups.
+- Strong Get an Estimate CTA.
+- Phone action uses the confirmed number.
+- Email uses info@v64digital.com; address stays hidden until configured.
+- Header may become sticky after scroll but must not obscure anchors.
+- Clear active route styling.
+- Menus close on Escape and when focus leaves appropriately.
+- Touch devices must have a usable click/tap interaction, not hover-only menus.
+
+MEGA-MENU GROUPS:
+- Residential
+- Commercial
+- Industrial
+- Electrical upgrades and repairs
+- Energy and emerging technology
+- View all services
+
+Only show services whose published/confirmed flag is true.
+
+MOBILE NAVIGATION:
+- Compact glass header with logo and accessible menu button.
+- Mobile menu panel with clear route hierarchy.
+- Optional persistent five-item bottom glass dock:
+  1. Call
+  2. WhatsApp
+  3. Home (centre)
+  4. Services
+  5. Estimate
+- Use confirmed phone and WhatsApp details.
+- Ensure the dock does not obscure forms, footer content, notices, focused
+  controls or browser keyboard.
+- Respect safe-area insets.
+- Add sufficient bottom page padding when dock is visible.
+- On very small screens, prevent cramped labels and accidental taps.
+- Provide aria-labels and visible focus indicators.
+
+======================================================================
+8. HOMEPAGE â€” SECTION-BY-SECTION SPECIFICATION
+======================================================================
+
+Build a distinctive, polished homepage with the following sections. Adapt order
+for the strongest narrative and conversion path.
+
+A. Announcement / utility strip (optional)
+- Only show operational notices if owner supplies real information.
+- Do not invent emergency availability or opening hours.
+
+B. Header
+- Glass nav, logo/wordmark, route links, estimate CTA, phone action.
+
+C. Hero
+- Strong US-English headline describing electrical services without claiming
+  geographic coverage, credentials or performance metrics.
+- Short supporting copy that explains the type of help offered in neutral terms.
+- Primary CTA: Request an Estimate.
+- Secondary CTA: Call.
+- WhatsApp action available.
+- Abstract electrical/circuit visual or approved owner-supplied hero photo.
+- Optional service chips only for confirmed services.
+- Avoid fake customer counts, star ratings, years of experience and guarantees.
+
+D. Trust / reassurance strip
+- Use factual process principles only when supportable.
+- Do not display accreditation logos, insurance badges or certification icons
+  without owner-supplied proof and approval.
+- Until then, use non-factual helpful labels such as â€œClear communicationâ€ only
+  if framed as service principles rather than proven claims.
+
+E. Intro / About preview
+- Brief brand introduction using placeholder-safe copy.
+- Link to About page.
+- Do not invent founder story, family history or business values.
+
+F. Service discovery
+- Visually rich service category cards.
+- Separate residential, commercial and industrial categories if the owner
+  confirms those markets.
+- Cards include title, concise factual explanation, icon and route.
+- Only published services appear.
+
+G. Why choose / working approach
+- Explain an intended process, not unverifiable performance.
+- Possible topics: understand the request, clarify scope, discuss options,
+  agree next steps, complete work and explain handover.
+- Avoid guarantees, fixed response times or claims of perfect workmanship.
+
+H. Featured projects
+- Show only real owner-approved projects.
+- If no project content exists, display a neutral â€œProject examples coming soonâ€
+  placeholder that does not fabricate project imagery or names.
+- Provide a portfolio CTA.
+
+I. Process preview
+- Enquiry â†’ discussion â†’ estimate/scope â†’ scheduling â†’ work â†’ handover.
+- Clearly state actual process is subject to owner confirmation.
+- Do not invent deposits, timelines or payment conditions.
+
+J. Electrical knowledge / resources
+- Feature glossary entries or safety education.
+- Keep general educational content accurate, cautious and not a substitute for
+  professional assessment.
+- Cite official sources in article content where research is used.
+
+K. FAQs preview
+- Short list of useful general questions.
+- Answers must not imply unconfirmed service availability, licensing or
+  jurisdictional rules.
+
+L. Estimate CTA band
+- High-contrast blue/purple glass surface.
+- Button to estimate form.
+- Phone and WhatsApp actions.
+
+M. News / insights preview
+- Do not invent published article dates, author identities or company news.
+- Can include clearly authored general educational resources once written and
+  reviewed. No fabricated business announcements.
+
+N. Footer
+- Brand wordmark.
+- Navigation and confirmed services.
+- Phone and WhatsApp.
+- Address hidden until verified.
+- Email hidden until verified.
+- Service area hidden until verified.
+- Use the owner-confirmed social profile links listed in section 3A.
+- Legal links.
+- Copyright year dynamic.
+- No invented company registration or licence numbers.
+
+======================================================================
+9. ABOUT PAGE
+======================================================================
+
+Create a substantial About page template with:
+- Brand introduction.
+- What the business does.
+- Service philosophy / working approach.
+- Residential, commercial or industrial focus only when confirmed.
+- Team section only with real approved names and photographs.
+- Company story only when owner provides it.
+- Values only when owner confirms them.
+- CTA to contact / request estimate.
+- FAQ or related service links.
+
+Until facts are supplied:
+- Do not invent a founder, team, company origin, years of experience or values.
+- Use editable neutral copy and explicit content placeholders in the data layer.
+- Hide incomplete factual sections from the public site.
+
+======================================================================
+10. SERVICES OVERVIEW AND DETAIL PAGE TEMPLATE
+======================================================================
+
+SERVICES OVERVIEW:
+- Service category introduction.
+- Search/filter or category tabs if there are enough confirmed services.
+- Residential / commercial / industrial grouping only when applicable.
+- Service cards with meaningful icons.
+- Clear path to each individual service.
+- Estimate CTA.
+- Service FAQ preview.
+- No unconfirmed service should appear as an available offering.
+
+PROPOSED SERVICE CATALOGUE:
+1. Residential electrical services
+2. Commercial electrical services
+3. Industrial electrical services
+4. Electrical repairs and troubleshooting
+5. Electrical panel and service upgrades
+6. Wiring and rewiring
+7. Lighting installation and upgrades
+8. Outlets and switches
+9. Ceiling fan installation
+10. Electrical safety inspections
+11. Electrical testing and diagnostics
+12. Surge protection
+13. Standby generator installation/service
+14. EV charger installation
+15. Solar electrical work
+16. Battery energy storage
+17. Smart home electrical systems
+18. Low-voltage and data cabling
+19. Outdoor and landscape lighting
+20. Emergency electrical service
+
+This is a proposed catalogue, NOT confirmation that Providus offers every item.
+Owner must confirm actual service offerings, scope, geographic availability,
+qualifications and any specialist requirements.
+
+DETAIL PAGE TEMPLATE:
+- Breadcrumbs.
+- Service title and concise introduction.
+- Hero visual placeholder / approved photo.
+- What the service generally involves.
+- Common situations / when a customer may enquire.
+- Scope and exclusions only when confirmed.
+- How the enquiry/work process operates, subject to owner confirmation.
+- Considerations and safety notes.
+- Related services.
+- Service-specific FAQs.
+- Contact and estimate CTAs.
+- Unique SEO title and description.
+- Appropriate structured data only when facts and schema requirements are met.
+
+Do not write detailed technical instructions that encourage unsafe DIY electrical
+work. Avoid claiming that a particular installation is code-compliant without
+qualified review and jurisdiction-specific confirmation.
+
+======================================================================
+11. US ELECTRICAL CONTEXT AND COMPLIANCE CAUTION
+======================================================================
+
+This website is USA-focused. Do not copy UK-specific laws or acronyms from the
+reference website.
+
+The United States has federal, state, county and local requirements that may
+differ by jurisdiction. Electrical licensing, permits, inspections, code
+adoption, utility requirements and contractor registration are not uniform
+nationwide.
+
+Rules for implementation:
+- Do not state that one code edition applies everywhere.
+- Do not promise compliance with the latest NEC edition in every location.
+- Do not publish licensing requirements as universal legal advice.
+- Do not claim Providus is licensed, bonded, insured, certified or permitted
+  unless the owner provides current evidence and the relevant jurisdiction.
+- Do not display a state licence badge or licence number until verified.
+- Do not publish local code advice as a substitute for the Authority Having
+  Jurisdiction (AHJ), utility or qualified professional.
+- If writing educational content about NEC, NFPA, OSHA, permits or local codes,
+  verify the current official source and state/local adoption before publication.
+- Distinguish national model codes/standards from locally adopted enforceable
+  requirements.
+- Never imply that all US states have identical rules.
+- Make jurisdiction-specific content configurable by state/market once known.
+
+Possible authoritative research destinations for future content verification:
+- National Fire Protection Association: https://www.nfpa.org/
+- Occupational Safety and Health Administration: https://www.osha.gov/
+- U.S. Department of Energy: https://www.energy.gov/
+- U.S. Department of Transportation / relevant EV charging information:
+  https://www.transportation.gov/
+- U.S. Consumer Product Safety Commission: https://www.cpsc.gov/
+- State and local licensing boards and building departments (must be selected
+  only after the owner supplies actual service locations).
+
+Do not imply endorsement by any of these organizations.
+
+======================================================================
+12. PROJECTS / PORTFOLIO
+======================================================================
+
+Create:
+- Projects overview page.
+- Category filters only when real project data exists.
+- Project detail route template.
+- Image gallery and optional lightbox.
+- Before/after comparison only when both approved images are supplied.
+- Project description fields for challenge, scope, approach, materials and result.
+
+Do not fabricate:
+- Customer names, company logos or client identities.
+- Project locations, dates, budgets or square footage.
+- Before/after results.
+- Project counts.
+- Testimonials attached to projects.
+- Electrical scope or certifications.
+
+If there are no approved projects, show a designed empty state and keep sample
+records out of production builds.
+
+======================================================================
+13. PROCESS PAGE
+======================================================================
+
+Explain a transparent customer journey using generic stages:
+1. Initial enquiry.
+2. Clarify project needs and location.
+3. Discuss scope and potential next steps.
+4. Provide an estimate/proposal if offered.
+5. Confirm scheduling and arrangements.
+6. Complete agreed work.
+7. Explain relevant handover information.
+
+Every step must be configurable to reflect the actual business workflow.
+Do not invent:
+- Site visit fees.
+- Free estimates.
+- Deposits or payment schedules.
+- Scheduling windows.
+- Response-time guarantees.
+- Warranties or guarantees.
+- Permit/inspection handling.
+- Cleanup promises or service-level commitments.
+
+======================================================================
+14. SERVICE AREAS PAGE
+======================================================================
+
+Create the page template and data structure, but do not publish city/state
+landing pages until the owner supplies actual service locations.
+
+Required configurable fields:
+- State.
+- City/metro.
+- County/region.
+- ZIP/postal codes if relevant.
+- Service radius if the business uses one.
+- Services available in that area.
+- Area-specific notes.
+
+No fake maps, generated street addresses, guessed ZIP codes or nationwide
+coverage statements. Do not add LocalBusiness location schema without verified
+address and service-area data.
+
+======================================================================
+15. RESOURCES, BLOG AND ELECTRICAL GLOSSARY
+======================================================================
+
+Create a content centre with:
+- Resources landing page.
+- Electrical glossary.
+- Article detail template.
+- Category/tag structure.
+- Related resources.
+- Search or filtering if useful.
+- Reading time only if calculated from actual content.
+- Author/date only when real and approved.
+
+Possible educational topics:
+- What an electrical panel does.
+- When a homeowner might contact an electrician about a panel.
+- Understanding circuit breakers.
+- What an electrical inspection may cover.
+- Common lighting upgrade considerations.
+- EV charging at home: questions to discuss with a qualified installer.
+- Generator and backup power planning considerations.
+- Surge protection basics.
+- Electrical safety warning signs.
+- Difference between residential and commercial electrical work.
+
+Content rules:
+- General education only, not a substitute for professional inspection.
+- No instructions for working on energized systems.
+- Verify current claims against reliable official sources.
+- Avoid legal conclusions and universal code claims.
+- Use original wording. Do not copy reference content.
+- Do not publish fake news, fake dates or fabricated business announcements.
+
+======================================================================
+16. FAQS
+======================================================================
+
+Create:
+- Main FAQ page with accessible accordion groups.
+- Relevant FAQ sections on service detail pages.
+- Search/filter only if the number of questions warrants it.
+
+Potential question themes:
+- What information should I provide when requesting an estimate?
+- Which areas do you serve?
+- Do you work on residential or commercial properties?
+- Do you install EV chargers?
+- Do you provide inspections or testing?
+- How are estimates and scheduling handled?
+- What should I do if I notice a potential electrical hazard?
+
+Answers about service availability must remain configurable until owner confirms.
+For immediate danger, advise people to keep away and contact emergency services
+or the appropriate utility where warranted; do not give risky repair steps.
+Do not promise emergency dispatch or 24/7 availability.
+
+======================================================================
+17. CONTACT PAGE AND QUOTE / ESTIMATE JOURNEY
+======================================================================
+
+CONTACT PAGE:
+- Phone: +1 825-394-2382, tel:+18253942382.
+- WhatsApp: https://wa.me/2348071038973.
+- Address hidden until confirmed.
+- Email hidden until confirmed.
+- Business hours hidden until confirmed.
+- Service area hidden until confirmed.
+- Contact form with honest frontend-only behaviour.
+- Clear note about how the visitor's message will be sent.
+
+ESTIMATE FORM PROPOSED FIELDS:
+Step 1 â€” Project type:
+- Residential
+- Commercial
+- Industrial
+- Other / Not sure
+Only show types the owner confirms are relevant.
+
+Step 2 â€” Service requested:
+- Select from confirmed service list.
+- Include â€œNot sure / Need guidanceâ€.
+
+Step 3 â€” Project information:
+- Short project description.
+- Property type (optional).
+- Project ZIP code or city/state (optional until service area is known).
+- Timeline (optional; do not imply a scheduling commitment).
+- Preferred contact method.
+
+Step 4 â€” Contact:
+- Name.
+- Phone.
+- Email (optional until business email/communication workflow is approved).
+- Consent/permission wording reviewed by owner.
+- Submit/continue action.
+
+FRONTEND-ONLY RULES:
+- Do not pretend a form is submitted to a server.
+- No fake â€œsuccessfully sentâ€ state.
+- No database, API, server route, authentication or cloud form endpoint.
+- Do not store personal data in localStorage/sessionStorage without explicit
+  approval and a clear privacy purpose.
+- Do not add file uploads that imply server receipt.
+- No hidden tracking or analytics scripts unless separately approved.
+
+Until a valid delivery destination or approved form integration exists:
+- The form may validate and prepare a message locally.
+- Provide Call and WhatsApp actions.
+- Explain that the site cannot submit/store the enquiry automatically.
+- If a WhatsApp prefilled message is used, state that the visitor must press Send
+  inside WhatsApp.
+- Do not show â€œYour request has been sentâ€.
+- Do not invent a business email or use the reference email.
+- mailto handoff uses the verified email info@v64digital.com only.
+
+Form UX:
+- Accessible labels and field descriptions.
+- Inline validation and clear error summaries.
+- Preserve entered values during a step transition only in component state.
+- Keyboard navigation and focus management.
+- Progress indicator with accessible text.
+- Review step before external handoff.
+- Clear privacy explanation.
+- Responsive layout and usable mobile controls.
+
+======================================================================
+18. PHONE / WHATSAPP CONFIGURATION
+======================================================================
+
+Create one central site configuration module, for example:
+src/config/siteConfig.ts
+
+Suggested typed shape:
+- brandName: "Providus Electrical"
+- country: "US"
+- locale: "en-US"
+- phoneDisplay: "+1 825-394-2382"
+- phoneHref: "tel:+18253942382"
+- whatsappDigits: "2348071038973"
+- whatsappHref: "https://wa.me/2348071038973"
+- email: ""
+- address: null
+- serviceAreas: []
+- businessHours: null
+- socialLinks: [TikTok, Facebook, YouTube, Instagram, LinkedIn, X, Pinterest]
+- websiteUrl: ""
+- logoPath: configurable local asset path
+- publishedServices: controlled list
+
+Use the central values everywhere. Do not hardcode the number separately in
+header, footer, dock, contact page and CTA components.
+
+WhatsApp prefilled message should be short, neutral and editable. Do not include
+sensitive project information in the URL. Encode the message safely. Do not
+claim that clicking a link sends the message.
+
+======================================================================
+19. ICONS AND APPROVED ICON SOURCE URLS
+======================================================================
+
+Use meaningful, consistent SVG icons. The preferred discovery source is
+Iconify. Include all eight source URLs in the project handover and this prompt:
+
+1. Iconify (preferred)
+   https://iconify.design
+
+2. Lucide
+   https://lucide.dev/icons/
+
+3. Tabler Icons
+   https://tabler.io/icons
+
+4. Heroicons
+   https://heroicons.com
+
+5. SVG Repo
+   https://www.svgrepo.com
+
+6. Phosphor Icons
+   https://phosphoricons.com
+
+7. Bootstrap Icons
+   https://icons.getbootstrap.com/
+
+8. Google Material Symbols
+   https://fonts.google.com/icons
+
+ICON IMPLEMENTATION:
+- Use icons only where they clarify meaning or improve navigation.
+- Choose distinct electrical/service icons that match their actual purpose.
+- Avoid using one lightning bolt icon for every service.
+- No emoji icons.
+- Prefer local SVG assets or inline SVG components.
+- Do not hotlink SVG assets at runtime.
+- Do not install an icon package unless already present in the starter; ask first
+  if a dependency is genuinely required.
+- Create a central Icon component or icon registry.
+- Keep SVG viewBox, sizing, stroke width, fill and currentColor conventions
+  consistent.
+- Use aria-hidden="true" for decorative icons.
+- Give icon-only controls accessible labels.
+- Keep icon paths and attribution/licensing information where required.
+- Verify each selected asset and its licence/usage terms.
+- The URLs above are source sites, not individual asset links. Do not invent
+  asset URLs or claim an asset has been verified when it has not.
+
+Potential semantic icon categories:
+- Residential / house wiring.
+- Commercial buildings.
+- Industrial / factory.
+- Electrical panel / circuit breaker.
+- Wiring / cable.
+- Lighting / bulb.
+- Outlet / receptacle.
+- Ceiling fan.
+- Inspection / clipboard-check.
+- Testing / gauge or activity.
+- Surge protection / shield.
+- Generator / power.
+- EV charger / car-electric.
+- Solar / sun.
+- Battery / battery-charging.
+- Smart home / house-wifi.
+- Low voltage / network.
+- Outdoor lighting / lamp.
+- Phone / phone-call.
+- WhatsApp brand mark only if a legally appropriate official/local asset is
+  selected; otherwise use a neutral message icon with accessible text.
+
+======================================================================
+20. IMAGES, PLACEHOLDERS AND ASSET MANIFEST
+======================================================================
+
+The owner supplies or generates the website images. The coding AI must not
+generate or search for images.
+
+Do not:
+- Generate images.
+- Use stock photography.
+- Reuse Carter Electrical images or any competitor imagery.
+- Scrape image assets from the reference site.
+- Hotlink remote images.
+- Pretend placeholders are real projects or staff.
+
+Create polished local placeholders and an image manifest. Use CSS gradients,
+abstract SVG illustrations, geometric circuit patterns, neutral image frames or
+simple locally authored decorative SVGs until approved photos are supplied.
+
+Suggested local asset paths:
+public/images/brand/
+public/images/home/
+public/images/about/
+public/images/services/
+public/images/projects/
+public/images/resources/
+public/images/team/
+public/icons/
+
+Create an image manifest with:
+- Asset ID.
+- Intended file path.
+- Page/section usage.
+- Recommended aspect ratio.
+- Recommended dimensions.
+- Alt-text guidance.
+- Status: placeholder / requested / supplied / approved.
+- Owner approval note.
+
+Suggested image needs:
+- Homepage hero.
+- Residential electrical work.
+- Commercial electrical environment.
+- Industrial electrical environment.
+- Electrical panel / equipment.
+- Lighting installation.
+- EV charging (only if service confirmed).
+- Solar/battery (only if confirmed).
+- Project gallery.
+- Team/about (only if approved).
+- Process imagery.
+- Resource article thumbnails.
+
+Ensure all placeholders have stable dimensions/aspect ratios to avoid layout
+shifts. Use responsive image techniques once real images are supplied.
+
+======================================================================
+21. COMPONENT ARCHITECTURE
+======================================================================
+
+Build reusable, strongly typed components. Adapt naming to the existing starter.
+
+Suggested components:
+- AppShell
+- SiteHeader
+- DesktopNavigation
+- ServicesMegaMenu
+- MobileNavigation
+- MobileActionDock
+- SiteFooter
+- PageContainer
+- SectionHeading
+- Breadcrumbs
+- PrimaryButton / SecondaryButton
+- GlassCard
+- ServiceCard
+- ServiceGrid
+- ServiceCategoryTabs
+- ServiceDetailHero
+- ProjectCard
+- ProjectGallery
+- BeforeAfterSlider (only when real image pairs exist)
+- ProcessTimeline
+- FAQAccordion
+- ContactActionGroup
+- PhoneLink
+- WhatsAppLink
+- EstimateForm
+- FormProgress
+- FormField
+- FormErrorSummary
+- ResourceCard
+- GlossaryEntry
+- Icon
+- ImagePlaceholder
+- SEOHead / metadata helper
+- NotFoundPage
+
+Component requirements:
+- Keep components focused and composable.
+- Avoid giant files and repeated markup.
+- Use TypeScript types/interfaces for all structured data.
+- Avoid `any` unless justified and documented.
+- Keep content data separate from layout.
+- Keep business facts in central config.
+- Keep published service flags central.
+- Use semantic HTML and correct interactive elements.
+- Buttons perform actions; links navigate.
+- Do not use clickable divs without proper semantics.
+
+======================================================================
+22. DATA AND FILE ORGANISATION
+======================================================================
+
+Inspect the starter first and follow its existing conventions. A possible structure:
+
+src/
+  app/
+    App.tsx
+    routes.tsx
+  components/
+    layout/
+    navigation/
+    ui/
+    forms/
+    services/
+    projects/
+    resources/
+  config/
+    siteConfig.ts
+    navigation.ts
+  data/
+    services.ts
+    faqs.ts
+    projects.ts
+    resources.ts
+    process.ts
+  pages/
+    HomePage.tsx
+    AboutPage.tsx
+    ServicesPage.tsx
+    ServiceDetailPage.tsx
+    ProjectsPage.tsx
+    ProjectDetailPage.tsx
+    ProcessPage.tsx
+    ServiceAreasPage.tsx
+    ResourcesPage.tsx
+    ResourceDetailPage.tsx
+    GlossaryPage.tsx
+    FAQsPage.tsx
+    ContactPage.tsx
+    EstimatePage.tsx
+    PrivacyPage.tsx
+    TermsPage.tsx
+    AccessibilityPage.tsx
+    NotFoundPage.tsx
+  styles/
+    tokens.css
+    global.css
+    components.css
+    utilities.css
+  utils/
+    formatters.ts
+    validation.ts
+    seo.ts
+    whatsapp.ts
+  types/
+    site.ts
+    service.ts
+    project.ts
+    resource.ts
+
+public/
+  icons/
+  images/
+  robots.txt (only appropriate production rules)
+  sitemap.xml (only real published routes)
+
+work/
+  build.txt
+  track.txt
+
+This is a suggested structure, not permission to move source files into the work
+folder. Keep the actual project code in the app source tree. Do not create a
+second nested project root.
+
+======================================================================
+23. TECHNICAL STACK AND ABSOLUTE RESTRICTIONS
+======================================================================
+
+Use the supplied existing Vite + React + TypeScript starter.
+
+Frontend only unless the owner explicitly asks for backend work.
+
+DO NOT ADD:
+- Node/Express backend.
+- API server.
+- Database.
+- Authentication backend.
+- CMS.
+- Server-side form handling.
+- Payment processing.
+- Unrequested cloud infrastructure.
+- Unrequested analytics/tracking.
+- Any third-party service integration not approved by the owner.
+
+NEVER RUN:
+- npm install
+- npm ci
+- yarn install
+- pnpm install
+
+Do not:
+- Modify node_modules.
+- Automatically update dependencies.
+- Replace lockfiles without permission.
+- Upgrade React, Vite, TypeScript or other dependencies without permission.
+- Add packages because they are convenient.
+- Change project tooling unnecessarily.
+
+Use only the packages and scripts already present. If a feature genuinely needs
+a missing package, document it in track.txt and ask the owner before changing
+dependencies.
+
+Routing:
+- Inspect whether React Router is already installed.
+- Use React Router only if already present.
+- Otherwise implement a lightweight, accessible route approach using existing
+  dependencies and browser history, or a simple route map appropriate to the
+  starter.
+- Do not install a router.
+
+Keep code:
+- Modular.
+- Strongly typed.
+- Maintainable.
+- Consistent.
+- Free of avoidable duplication.
+- Free of dead code and unused imports.
+
+Do not make external network calls from the app at runtime unless explicitly
+approved. No remote font/image/icon hotlinks. Prefer system fonts or locally
+available assets.
+
+======================================================================
+24. SEO AND STRUCTURED DATA
+======================================================================
+
+Implement:
+- Unique page title per published route.
+- Unique meta description per published route.
+- Semantic heading hierarchy.
+- Descriptive slugs.
+- Canonical URL configuration placeholder.
+- Open Graph title/description/image placeholders.
+- Social metadata only where relevant.
+- Breadcrumbs.
+- Internal links between services, resources and projects.
+- robots.txt appropriate to the deployment.
+- sitemap.xml containing only real published routes.
+- Descriptive link text.
+- Correct page language en-US.
+
+Structured data:
+- Use only supported schema types and verified facts.
+- Do not create LocalBusiness schema with invented address, phone context,
+  opening hours, service area, rating or reviews.
+- Do not invent aggregate ratings.
+- Do not invent prices or offers.
+- Do not mark unconfirmed services as provided.
+- If a business schema is included, include only verified values and leave
+  unavailable properties out.
+- Do not create fake Article author/date information.
+- Ensure structured data matches visible page content.
+
+======================================================================
+25. ACCESSIBILITY
+======================================================================
+
+Target WCAG 2.2 AA as a practical quality goal. Do not claim formal certification.
+
+Requirements:
+- Semantic landmarks and heading hierarchy.
+- Keyboard-operable navigation and mega-menu.
+- Escape closes menus/dialogs where appropriate.
+- Visible focus indicators.
+- Sufficient text/background contrast, including all glass surfaces.
+- Accessible form labels, descriptions and errors.
+- Error summary with links/focus to invalid fields where practical.
+- Buttons and links use correct semantics.
+- Meaningful alt text for approved informative images.
+- Empty alt for decorative images.
+- Icon-only controls have accessible names.
+- Accordions expose expanded state.
+- Respect prefers-reduced-motion.
+- Do not rely on colour alone to communicate status.
+- Mobile dock must not cover focus or content.
+- Test at 200% zoom and narrow viewport.
+- Ensure controls have comfortable touch targets.
+- Avoid auto-playing content and keyboard traps.
+
+======================================================================
+26. PERFORMANCE AND RESPONSIVE DESIGN
+======================================================================
+
+Responsive target range:
+- 320px narrow mobile.
+- 360px / 375px common mobile.
+- 414px large mobile.
+- 768px tablet.
+- 1024px small desktop/tablet landscape.
+- 1280px desktop.
+- 1440px desktop.
+- 1920px wide desktop.
+
+Requirements:
+- Mobile-first layout.
+- No horizontal overflow.
+- Responsive typography and spacing.
+- CSS Grid/Flexbox.
+- Use clamp() for fluid type/spacing where appropriate.
+- Lazy-load below-the-fold images.
+- Reserve image dimensions to avoid layout shift.
+- Avoid huge background images.
+- Avoid unnecessary JS and libraries.
+- Avoid expensive animation loops.
+- Use CSS transforms/opacity for lightweight motion.
+- Use backdrop-filter only with fallback.
+- Keep glass layers limited to avoid excessive blur cost.
+- Test mobile performance and interaction responsiveness.
+
+======================================================================
+27. PRIVACY, TERMS AND USER DATA
+======================================================================
+
+Create privacy and terms page templates, but do not invent legal company identity,
+registered address, jurisdiction, retention periods, data processor relationships,
+or privacy practices.
+
+Mark legal copy as requiring owner/legal review before publication. Do not claim
+the site collects or stores information if it does not. Do not add analytics,
+cookies, advertising pixels or form storage without approval.
+
+If any external communication link is used, explain that the visitor leaves the
+website and interacts with their chosen phone/WhatsApp/email application.
+
+======================================================================
+28. QUALITY ASSURANCE AND ACCEPTANCE CRITERIA
+======================================================================
+
+Before declaring completion, verify and record:
+
+FUNCTIONAL:
+- Every published route renders.
+- Navigation works.
+- Mega-menu works by mouse, touch and keyboard.
+- Mobile menu opens/closes correctly.
+- Mobile dock links work and do not obstruct content.
+- Phone link opens tel:+18253942382.
+- WhatsApp link opens https://wa.me/2348071038973.
+- Estimate form validates correctly.
+- Form does not claim server submission.
+- Email handoff uses info@v64digital.com.
+- Unconfigured address is hidden.
+- Unconfirmed service pages are not publicly promoted.
+- No dead CTA buttons.
+- No broken internal links.
+- 404 route works.
+- Accordions and filters work.
+- Project gallery works when actual data exists.
+
+TECHNICAL:
+- Existing scripts run without changing dependencies.
+- No package installation commands run.
+- node_modules untouched.
+- No unexpected lockfile changes.
+- TypeScript checks pass using existing scripts where available.
+- Build passes using existing scripts where available.
+- No console errors.
+- No missing imports.
+- No unused or broken route references.
+- No remote hotlinked images/icons/fonts.
+- No backend or database added.
+
+RESPONSIVE:
+- Test at 320, 375, 414, 768, 1024, 1280, 1440 and 1920px.
+- No horizontal scrolling.
+- Header and mobile dock usable.
+- Forms fit mobile screens.
+- Text remains readable on glass surfaces.
+- Images preserve aspect ratio.
+- No clipped menus or dialogs.
+
+ACCESSIBILITY:
+- Keyboard-only navigation.
+- Visible focus.
+- Menu/accordion states announced.
+- Form errors accessible.
+- Contrast checked.
+- Reduced motion respected.
+- Zoom/layout checked.
+
+CONTENT:
+- No copied reference text.
+- No reference branding or imagery.
+- No fabricated reviews, projects, metrics or staff.
+- No fake address or email.
+- No unconfirmed service claims.
+- No unverified licences/certifications/insurance.
+- No invented business hours or emergency promise.
+- No nationwide coverage claim.
+- US English used consistently.
+- Legal content flagged for owner review.
+
+Record what was actually tested and what could not be tested. Do not mark a task
+complete simply because a page or component exists.
+
+======================================================================
+29. OWNER INPUTS REQUIRED
+======================================================================
+
+The site can be designed and implemented with placeholders, but the following
+details are needed before public launch:
+
+1. Confirm the exact public-facing brand spelling and capitalization:
+   Providus Electrical.
+2. Confirm the business is operating in the United States and identify the
+   actual state(s) and city/metro service areas.
+3. Confirm the supplied business phone and both WhatsApp numbers before publication
+   number and whether it accepts calls and WhatsApp messages.
+4. Supply the real business email address if one should be shown.
+5. Supply the real business address only if it should be published.
+6. Confirm whether the business serves residential, commercial, industrial or
+   other customer types.
+7. Confirm exactly which proposed services are offered.
+8. Confirm which services are excluded.
+9. Confirm emergency callout availability and hours, if any.
+10. Confirm actual business hours.
+11. Supply verified licence numbers and jurisdictions, if applicable.
+12. Supply insurance details only if approved for public display.
+13. Supply certifications, memberships and installer approvals with evidence.
+14. Supply the company story and approved values.
+15. Supply team names, roles and approved photos if desired.
+16. Supply real project examples and permission to publish them.
+17. Supply approved testimonials and permission to display them.
+18. Supply approved service/work images.
+19. Supply social media URLs.
+20. Supply official domain and deployment details.
+21. Confirm actual estimate process and whether estimates are free or paid.
+22. Confirm warranties/guarantees only if terms are documented.
+23. Confirm whether EV charging, solar, batteries, generators and smart-home
+    work are genuinely offered.
+24. Review privacy, terms and accessibility content before publication.
+
+Do not block initial implementation on missing facts. Use central placeholders,
+hide unconfigured public fields and list owner decisions in track.txt.
+
+======================================================================
+30. FINAL HANDOVER
+======================================================================
+
+At completion provide:
+- Full implementation summary.
+- Route list.
+- Main components created.
+- Business configuration location.
+- Image manifest location.
+- Icon registry and asset locations.
+- List of owner-supplied assets still required.
+- List of owner decisions still required.
+- QA results with exact checks performed.
+- Any errors, limitations or deferred work.
+- Confirmation that no package installs or node_modules modifications occurred.
+- Updated track.txt.
+
+Do not create or claim a production deployment unless explicitly requested.
+Do not claim that the site is legally compliant, licensed, certified, insured,
+or available nationwide without verified evidence.
+
+The purpose is to create a beautiful, credible, usable and maintainable US
+electrical services website while protecting the business from fabricated
+claims and unverified contact/location details.
+
+END OF MASTER BUILD PROMPT
